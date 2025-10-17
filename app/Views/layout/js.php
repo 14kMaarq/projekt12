@@ -1,0 +1,1 @@
+<script> src="<?= base_url('node_modules/boostrap/dist/js/boostrap.bundle.min.js'); ?>" </script>
