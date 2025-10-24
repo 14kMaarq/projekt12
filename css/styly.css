@@ -1,0 +1,19 @@
+body {
+    background-color: rgb(231, 157, 157);
+    
+    }
+    arrow{
+    position: absolute;
+    
+    }
+    .carousel-control-prev {
+        left: -150px;  
+      }
+      
+      .carousel-control-next {
+        right: -150px; 
+      }
+      .carousel-indicators {
+    bottom: -55px;
+    
+      }

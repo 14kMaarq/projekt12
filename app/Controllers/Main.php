@@ -26,4 +26,24 @@ public function initController(RequestInterface $request, ResponseInterface $res
         echo view('main_page3');
 
     }
+    public function page4(){
+        echo view('main_page4');
+
+    }
+    public function page5(){
+        echo view('main_page5');
+
+    }
+    public function page6(){
+        echo view('main_page6');
+
+    }
+    public function page7(){
+        echo view('main_page7');
+
+    }
+    public function page8(){
+        echo view('main_page8');
+
+    }
 }
